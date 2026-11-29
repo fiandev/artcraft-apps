@@ -149,38 +149,38 @@
       }
     },
     "effectcraft": {
-      "last_tag": "v0.25.1",
+      "last_tag": "v0.26.0",
       "releases": {
-        "v0.25.1": {
-          "effectcraft-0.25.1-linux-aarch64.rpm": {
-            "build_id": 11383316,
+        "v0.26.0": {
+          "effectcraft-0.26.0-linux-aarch64.rpm": {
+            "build_id": 11405810,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-24T02:19:30+00:00"
+            "published_at": "2026-11-29T13:31:17+00:00"
           },
-          "effectcraft-0.25.1-linux-riscv64.rpm": {
-            "build_id": 11383318,
+          "effectcraft-0.26.0-linux-riscv64.rpm": {
+            "build_id": 11405811,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-24T02:19:37+00:00"
+            "published_at": "2026-11-29T13:31:23+00:00"
           },
-          "effectcraft-0.25.1-linux-x86_64.rpm": {
-            "build_id": 11383319,
+          "effectcraft-0.26.0-linux-x86_64.rpm": {
+            "build_id": 11405812,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-24T02:19:44+00:00"
+            "published_at": "2026-11-29T13:31:28+00:00"
           }
         }
       }
@@ -260,38 +260,38 @@
       }
     },
     "gridcraft": {
-      "last_tag": "v0.19.1",
+      "last_tag": "v0.20.0",
       "releases": {
-        "v0.19.1": {
-          "gridcraft-0.19.1-linux-aarch64.rpm": {
-            "build_id": 11311407,
+        "v0.20.0": {
+          "gridcraft-0.20.0-linux-aarch64.rpm": {
+            "build_id": 11405813,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-12T03:55:41+00:00"
+            "published_at": "2026-11-29T13:31:33+00:00"
           },
-          "gridcraft-0.19.1-linux-riscv64.rpm": {
-            "build_id": 11311408,
+          "gridcraft-0.20.0-linux-riscv64.rpm": {
+            "build_id": 11405814,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-12T03:55:47+00:00"
+            "published_at": "2026-11-29T13:31:36+00:00"
           },
-          "gridcraft-0.19.1-linux-x86_64.rpm": {
-            "build_id": 11311409,
+          "gridcraft-0.20.0-linux-x86_64.rpm": {
+            "build_id": 11405815,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-12T03:55:52+00:00"
+            "published_at": "2026-11-29T13:31:39+00:00"
           }
         }
       }
@@ -408,38 +408,38 @@
       }
     },
     "soundcraft": {
-      "last_tag": "v0.20.1",
+      "last_tag": "v0.21.0",
       "releases": {
-        "v0.20.1": {
-          "soundcraft-0.20.1-linux-aarch64.rpm": {
-            "build_id": 11311417,
+        "v0.21.0": {
+          "soundcraft-0.21.0-linux-aarch64.rpm": {
+            "build_id": 11405816,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-12T03:56:50+00:00"
+            "published_at": "2026-11-29T13:31:43+00:00"
           },
-          "soundcraft-0.20.1-linux-riscv64.rpm": {
-            "build_id": 11311418,
+          "soundcraft-0.21.0-linux-riscv64.rpm": {
+            "build_id": 11405817,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-12T03:56:53+00:00"
+            "published_at": "2026-11-29T13:31:45+00:00"
           },
-          "soundcraft-0.20.1-linux-x86_64.rpm": {
-            "build_id": 11311419,
+          "soundcraft-0.21.0-linux-x86_64.rpm": {
+            "build_id": 11405819,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-12T03:56:56+00:00"
+            "published_at": "2026-11-29T13:31:47+00:00"
           }
         }
       }
