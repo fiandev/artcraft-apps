@@ -38,38 +38,38 @@
       }
     },
     "craft-launcher": {
-      "last_tag": "v0.20.5",
+      "last_tag": "v0.20.7",
       "releases": {
-        "v0.20.5": {
-          "artcraft-launcher-0.20.5-linux-aarch64.rpm": {
-            "build_id": 11407129,
+        "v0.20.7": {
+          "artcraft-launcher-0.20.7-linux-aarch64.rpm": {
+            "build_id": 11410406,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-29T21:49:56+00:00"
+            "published_at": "2026-11-30T15:44:33+00:00"
           },
-          "artcraft-launcher-0.20.5-linux-riscv64.rpm": {
-            "build_id": 11407130,
+          "artcraft-launcher-0.20.7-linux-riscv64.rpm": {
+            "build_id": 11410407,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-29T21:49:58+00:00"
+            "published_at": "2026-11-30T15:44:37+00:00"
           },
-          "artcraft-launcher-0.20.5-linux-x86_64.rpm": {
-            "build_id": 11407131,
+          "artcraft-launcher-0.20.7-linux-x86_64.rpm": {
+            "build_id": 11410408,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-29T21:49:59+00:00"
+            "published_at": "2026-11-30T15:44:40+00:00"
           }
         }
       }
@@ -186,38 +186,38 @@
       }
     },
     "figcraft": {
-      "last_tag": "v0.18.1",
+      "last_tag": "v0.19.0",
       "releases": {
-        "v0.18.1": {
-          "figcraft-0.18.1-linux-aarch64.rpm": {
-            "build_id": 11311423,
+        "v0.19.0": {
+          "figcraft-0.19.0-linux-aarch64.rpm": {
+            "build_id": 11410398,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-12T03:57:38+00:00"
+            "published_at": "2026-11-30T15:43:56+00:00"
           },
-          "figcraft-0.18.1-linux-riscv64.rpm": {
-            "build_id": 11311424,
+          "figcraft-0.19.0-linux-riscv64.rpm": {
+            "build_id": 11410400,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-12T03:57:48+00:00"
+            "published_at": "2026-11-30T15:44:07+00:00"
           },
-          "figcraft-0.18.1-linux-x86_64.rpm": {
-            "build_id": 11311425,
+          "figcraft-0.19.0-linux-x86_64.rpm": {
+            "build_id": 11410402,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-12T03:57:57+00:00"
+            "published_at": "2026-11-30T15:44:19+00:00"
           }
         }
       }
@@ -334,38 +334,38 @@
       }
     },
     "pdfcraft": {
-      "last_tag": "v0.22.0",
+      "last_tag": "v0.23.0",
       "releases": {
-        "v0.22.0": {
-          "pdfcraft-0.22.0-linux-aarch64.rpm": {
-            "build_id": 11378093,
+        "v0.23.0": {
+          "pdfcraft-0.23.0-linux-aarch64.rpm": {
+            "build_id": 11410391,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-23T03:46:10+00:00"
+            "published_at": "2026-11-30T15:42:08+00:00"
           },
-          "pdfcraft-0.22.0-linux-riscv64.rpm": {
-            "build_id": 11378094,
+          "pdfcraft-0.23.0-linux-riscv64.rpm": {
+            "build_id": 11410392,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-23T03:46:22+00:00"
+            "published_at": "2026-11-30T15:42:22+00:00"
           },
-          "pdfcraft-0.22.0-linux-x86_64.rpm": {
-            "build_id": 11378095,
+          "pdfcraft-0.23.0-linux-x86_64.rpm": {
+            "build_id": 11410393,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-23T03:46:33+00:00"
+            "published_at": "2026-11-30T15:42:36+00:00"
           }
         }
       }
@@ -445,38 +445,38 @@
       }
     },
     "vectorcraft": {
-      "last_tag": "v0.24.1",
+      "last_tag": "v0.25.0",
       "releases": {
-        "v0.24.1": {
-          "vectorcraft-0.24.1-linux-aarch64.rpm": {
-            "build_id": 11315624,
+        "v0.25.0": {
+          "vectorcraft-0.25.0-linux-aarch64.rpm": {
+            "build_id": 11410394,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-12T12:54:04+00:00"
+            "published_at": "2026-11-30T15:42:56+00:00"
           },
-          "vectorcraft-0.24.1-linux-riscv64.rpm": {
-            "build_id": 11315625,
+          "vectorcraft-0.25.0-linux-riscv64.rpm": {
+            "build_id": 11410395,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-12T12:54:11+00:00"
+            "published_at": "2026-11-30T15:43:13+00:00"
           },
-          "vectorcraft-0.24.1-linux-x86_64.rpm": {
-            "build_id": 11315626,
+          "vectorcraft-0.25.0-linux-x86_64.rpm": {
+            "build_id": 11410397,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-12T12:54:19+00:00"
+            "published_at": "2026-11-30T15:43:32+00:00"
           }
         }
       }
