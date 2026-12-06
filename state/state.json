@@ -186,38 +186,38 @@
       }
     },
     "figcraft": {
-      "last_tag": "v0.19.0",
+      "last_tag": "v0.20.0",
       "releases": {
-        "v0.19.0": {
-          "figcraft-0.19.0-linux-aarch64.rpm": {
-            "build_id": 11410398,
+        "v0.20.0": {
+          "figcraft-0.20.0-linux-aarch64.rpm": {
+            "build_id": 11443907,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-30T15:43:56+00:00"
+            "published_at": "2026-12-06T21:57:01+00:00"
           },
-          "figcraft-0.19.0-linux-riscv64.rpm": {
-            "build_id": 11410400,
+          "figcraft-0.20.0-linux-riscv64.rpm": {
+            "build_id": 11443908,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-30T15:44:07+00:00"
+            "published_at": "2026-12-06T21:57:10+00:00"
           },
-          "figcraft-0.19.0-linux-x86_64.rpm": {
-            "build_id": 11410402,
+          "figcraft-0.20.0-linux-x86_64.rpm": {
+            "build_id": 11443909,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-30T15:44:19+00:00"
+            "published_at": "2026-12-06T21:57:22+00:00"
           }
         }
       }
