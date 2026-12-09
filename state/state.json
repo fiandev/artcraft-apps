@@ -371,38 +371,38 @@
       }
     },
     "photocraft": {
-      "last_tag": "v0.24.3",
+      "last_tag": "v0.24.4",
       "releases": {
-        "v0.24.3": {
-          "photocraft-0.24.3-linux-aarch64.rpm": {
-            "build_id": 11450803,
+        "v0.24.4": {
+          "photocraft-0.24.4-linux-aarch64.rpm": {
+            "build_id": 11457289,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-12-08T05:09:27+00:00"
+            "published_at": "2026-12-09T02:44:02+00:00"
           },
-          "photocraft-0.24.3-linux-riscv64.rpm": {
-            "build_id": 11450804,
+          "photocraft-0.24.4-linux-riscv64.rpm": {
+            "build_id": 11457291,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-12-08T05:09:38+00:00"
+            "published_at": "2026-12-09T02:44:19+00:00"
           },
-          "photocraft-0.24.3-linux-x86_64.rpm": {
-            "build_id": 11450805,
+          "photocraft-0.24.4-linux-x86_64.rpm": {
+            "build_id": 11457292,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-12-08T05:09:48+00:00"
+            "published_at": "2026-12-09T02:44:34+00:00"
           }
         }
       }
