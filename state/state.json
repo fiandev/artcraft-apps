@@ -38,38 +38,38 @@
       }
     },
     "craft-launcher": {
-      "last_tag": "v0.20.7",
+      "last_tag": "v0.20.9",
       "releases": {
-        "v0.20.7": {
-          "artcraft-launcher-0.20.7-linux-aarch64.rpm": {
-            "build_id": 11410406,
+        "v0.20.9": {
+          "artcraft-launcher-0.20.9-linux-aarch64.rpm": {
+            "build_id": 11463605,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-30T15:44:33+00:00"
+            "published_at": "2026-12-09T17:00:13+00:00"
           },
-          "artcraft-launcher-0.20.7-linux-riscv64.rpm": {
-            "build_id": 11410407,
+          "artcraft-launcher-0.20.9-linux-riscv64.rpm": {
+            "build_id": 11463606,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-30T15:44:37+00:00"
+            "published_at": "2026-12-09T17:00:19+00:00"
           },
-          "artcraft-launcher-0.20.7-linux-x86_64.rpm": {
-            "build_id": 11410408,
+          "artcraft-launcher-0.20.9-linux-x86_64.rpm": {
+            "build_id": 11463607,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-30T15:44:40+00:00"
+            "published_at": "2026-12-09T17:00:22+00:00"
           }
         }
       }
@@ -482,38 +482,38 @@
       }
     },
     "wordcraft": {
-      "last_tag": "v0.20.2",
+      "last_tag": "v0.21.0",
       "releases": {
-        "v0.20.2": {
-          "wordcraft-0.20.2-linux-aarch64.rpm": {
-            "build_id": 11447219,
+        "v0.21.0": {
+          "wordcraft-0.21.0-linux-aarch64.rpm": {
+            "build_id": 11463590,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-12-07T15:41:43+00:00"
+            "published_at": "2026-12-09T16:59:16+00:00"
           },
-          "wordcraft-0.20.2-linux-riscv64.rpm": {
-            "build_id": 11447220,
+          "wordcraft-0.21.0-linux-riscv64.rpm": {
+            "build_id": 11463591,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-12-07T15:41:55+00:00"
+            "published_at": "2026-12-09T16:59:35+00:00"
           },
-          "wordcraft-0.20.2-linux-x86_64.rpm": {
-            "build_id": 11447222,
+          "wordcraft-0.21.0-linux-x86_64.rpm": {
+            "build_id": 11463600,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-12-07T15:42:07+00:00"
+            "published_at": "2026-12-09T16:59:54+00:00"
           }
         }
       }
