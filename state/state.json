@@ -1,38 +1,38 @@
 {
   "apps": {
     "cadcraft": {
-      "last_tag": "v0.21.0",
+      "last_tag": "v0.22.1",
       "releases": {
-        "v0.21.0": {
-          "cadcraft-0.21.0-linux-aarch64.rpm": {
-            "build_id": 11404572,
+        "v0.22.1": {
+          "cadcraft-0.22.1-linux-aarch64.rpm": {
+            "build_id": 11537110,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-28T22:52:19+00:00"
+            "published_at": "2026-12-17T10:03:46+00:00"
           },
-          "cadcraft-0.21.0-linux-riscv64.rpm": {
-            "build_id": 11404573,
+          "cadcraft-0.22.1-linux-riscv64.rpm": {
+            "build_id": 11537120,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-28T22:52:25+00:00"
+            "published_at": "2026-12-17T10:03:54+00:00"
           },
-          "cadcraft-0.21.0-linux-x86_64.rpm": {
-            "build_id": 11404574,
+          "cadcraft-0.22.1-linux-x86_64.rpm": {
+            "build_id": 11537125,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-28T22:52:32+00:00"
+            "published_at": "2026-12-17T10:04:06+00:00"
           }
         }
       }
