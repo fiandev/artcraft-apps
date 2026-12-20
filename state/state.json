@@ -112,38 +112,38 @@
       }
     },
     "designcraft": {
-      "last_tag": "v0.22.0",
+      "last_tag": "v0.23.0",
       "releases": {
-        "v0.22.0": {
-          "designcraft-0.22.0-linux-aarch64.rpm": {
-            "build_id": 11404569,
+        "v0.23.0": {
+          "designcraft-0.23.0-linux-aarch64.rpm": {
+            "build_id": 11565122,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-28T22:51:54+00:00"
+            "published_at": "2026-12-20T06:34:26+00:00"
           },
-          "designcraft-0.22.0-linux-riscv64.rpm": {
-            "build_id": 11404570,
+          "designcraft-0.23.0-linux-riscv64.rpm": {
+            "build_id": 11565123,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-28T22:52:02+00:00"
+            "published_at": "2026-12-20T06:34:35+00:00"
           },
-          "designcraft-0.22.0-linux-x86_64.rpm": {
-            "build_id": 11404571,
+          "designcraft-0.23.0-linux-x86_64.rpm": {
+            "build_id": 11565124,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-28T22:52:10+00:00"
+            "published_at": "2026-12-20T06:34:43+00:00"
           }
         }
       }
