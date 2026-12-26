@@ -75,38 +75,38 @@
       }
     },
     "deckcraft": {
-      "last_tag": "v0.20.0",
+      "last_tag": "v0.21.0",
       "releases": {
-        "v0.20.0": {
-          "deckcraft-0.20.0-linux-aarch64.rpm": {
-            "build_id": 11404575,
+        "v0.21.0": {
+          "deckcraft-0.21.0-linux-aarch64.rpm": {
+            "build_id": 11597698,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-11-28T22:52:42+00:00"
+            "published_at": "2026-12-26T16:30:47+00:00"
           },
-          "deckcraft-0.20.0-linux-riscv64.rpm": {
-            "build_id": 11404576,
+          "deckcraft-0.21.0-linux-riscv64.rpm": {
+            "build_id": 11597699,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-11-28T22:52:48+00:00"
+            "published_at": "2026-12-26T16:30:54+00:00"
           },
-          "deckcraft-0.20.0-linux-x86_64.rpm": {
-            "build_id": 11404577,
+          "deckcraft-0.21.0-linux-x86_64.rpm": {
+            "build_id": 11597700,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-11-28T22:52:56+00:00"
+            "published_at": "2026-12-26T16:31:01+00:00"
           }
         }
       }
