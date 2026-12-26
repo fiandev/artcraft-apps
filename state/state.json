@@ -38,38 +38,38 @@
       }
     },
     "craft-launcher": {
-      "last_tag": "v0.21.2",
+      "last_tag": "v0.21.3",
       "releases": {
-        "v0.21.2": {
-          "artcraft-launcher-0.21.2-linux-aarch64.rpm": {
-            "build_id": 11585917,
+        "v0.21.3": {
+          "artcraft-launcher-0.21.3-linux-aarch64.rpm": {
+            "build_id": 11596080,
             "chroots": [
               "fedora-43-aarch64",
               "fedora-44-aarch64",
               "fedora-45-aarch64",
               "fedora-rawhide-aarch64"
             ],
-            "published_at": "2026-12-23T23:45:56+00:00"
+            "published_at": "2026-12-26T02:25:25+00:00"
           },
-          "artcraft-launcher-0.21.2-linux-riscv64.rpm": {
-            "build_id": 11585918,
+          "artcraft-launcher-0.21.3-linux-riscv64.rpm": {
+            "build_id": 11596081,
             "chroots": [
               "fedora-43-riscv64",
               "fedora-44-riscv64",
               "fedora-45-riscv64",
               "fedora-rawhide-riscv64"
             ],
-            "published_at": "2026-12-23T23:45:57+00:00"
+            "published_at": "2026-12-26T02:25:28+00:00"
           },
-          "artcraft-launcher-0.21.2-linux-x86_64.rpm": {
-            "build_id": 11585919,
+          "artcraft-launcher-0.21.3-linux-x86_64.rpm": {
+            "build_id": 11596082,
             "chroots": [
               "fedora-43-x86_64",
               "fedora-44-x86_64",
               "fedora-45-x86_64",
               "fedora-rawhide-x86_64"
             ],
-            "published_at": "2026-12-23T23:45:59+00:00"
+            "published_at": "2026-12-26T02:25:31+00:00"
           }
         }
       }
